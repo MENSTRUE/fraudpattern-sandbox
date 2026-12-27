@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/diagrams/inference_pipeline.mmd",
+    "bytes": 216,
+    "sha256": "e4cd438067f2b4587f8c604813083e2625765934680abeb7084097b9dda97c00"
+  },
+  {
+    "path": "assets/plots/01_dataset_overview.png",
+    "bytes": 52905,
+    "sha256": "a53d1717fb7af9ef7e3facb51dccf3e10bafa8e56fa96e454b53eb0d8d1c6ea9"
+  },
+  {
+    "path": "assets/plots/02_learning_curves.png",
+    "bytes": 93491,
+    "sha256": "f1dd7d460b6a15638d2058c586ecfe1a00547f03d2205424d61e9c6334466674"
+  },
+  {
+    "path": "assets/plots/03_test_evaluation.png",
+    "bytes": 55212,
+    "sha256": "9f5ea144f1e7915e356482b55cb0d63b5cb96581039fba069982ab746ec865a0"
+  },
+  {
+    "path": "models/feature_scaler.joblib",
+    "bytes": 1224,
+    "sha256": "cad553d0fbbbeb23c61d857715cc4bdfd438de2973882f35edca024119d2c24e"
+  },
+  {
+    "path": "models/fraud_pattern_sandbox.onnx",
+    "bytes": 1562593,
+    "sha256": "8644501483edf181b0e85c3c6597a1d4da0633f0544520144d68f389f8ec987a"
+  },
+  {
+    "path": "models/isolation_forest.joblib",
+    "bytes": 1367513,
+    "sha256": "6aa702c2a7ba2eefcc09661a48f514a164bb9f212a8c39180602e1b47e8411fe"
+  },
+  {
+    "path": "models/logreg_balanced.joblib",
+    "bytes": 1135,
+    "sha256": "7b9a9155b4f2e3ac009402e508b2bd5313e8b085ebfd81f05e8b6008d628bd00"
+  },
+  {
+    "path": "models/mlp_pytorch.pt",
+    "bytes": 24587,
+    "sha256": "4199bff5107f401a0023f6544e015999f872d9a0792c6e8b2ef90edf7951e129"
+  },
+  {
+    "path": "models/model_metadata.json",
+    "bytes": 1737,
+    "sha256": "554b978332de7f1762b0664ca470cd25990de568194c1308099badb089b9ecb9"
+  },
+  {
+    "path": "models/rf_classifier.joblib",
+    "bytes": 3347385,
+    "sha256": "ae32239660417fca2884ce0a1d31393224c18d54a4d933d4db117249ff524c85"
+  },
+  {
+    "path": "models/sample_transactions.json",
+    "bytes": 5942,
+    "sha256": "7cdce0fd363e29680b991f541c8f5218d131bdbca6ff370ca8d0afa607af5bd7"
+  },
+  {
+    "path": "reports/auxiliary_sources_audit.json",
+    "bytes": 2280,
+    "sha256": "be464bc40d557c1b297fe6d09d027cabb7f4fc264a5b38f32932efc75f54aa45"
+  },
+  {
+    "path": "reports/dataset_audit.json",
+    "bytes": 561,
+    "sha256": "a98b8e78009f312d5fbed4896e7842df5f0409a9a3e1bd5f52cefa8e1c3cf9be"
+  },
+  {
+    "path": "reports/experiment_config.json",
+    "bytes": 556,
+    "sha256": "9bc7f9bde82a38b4737978eed2fb22da516596426bf196b76543d0c1172c0ef0"
+  },
+  {
+    "path": "reports/history_mlp_pytorch.csv",
+    "bytes": 2294,
+    "sha256": "b4a3e1de48dab88fcd55a6636f24e88bbd24b227732781e8daea4844c9df88cc"
+  },
+  {
+    "path": "reports/leakage_audit.json",
+    "bytes": 388,
+    "sha256": "60c9edea58464ba9b8ba4408a99666509f6c17dba0a481870bb8b66f0d7104f8"
+  },
+  {
+    "path": "reports/onnx_validation.json",
+    "bytes": 199,
+    "sha256": "e4acb3b91054d2b33704332662c0eeb4e377fa5278c952468d298d204ca0d246"
+  },
+  {
+    "path": "reports/split_summary.csv",
+    "bytes": 105,
+    "sha256": "432e745635aeff4410968dc4866588ca7fa246f6d4ceeebd1c7d6fddd84bb7fa"
+  },
+  {
+    "path": "reports/test_errors_top.csv",
+    "bytes": 559,
+    "sha256": "8a8fafaf2606ee0766546f62118a3cf26e0fc661fbe5583fa8488ab32c60b2f3"
+  },
+  {
+    "path": "reports/test_metrics.json",
+    "bytes": 1223,
+    "sha256": "2b4a860042389f5756a90369b0a6da0ea3467df6cea1acb77032f721c35424cc"
+  },
+  {
+    "path": "reports/test_per_class_metrics.csv",
+    "bytes": 113,
+    "sha256": "af554f61e46ecc12bb03a12491340b611e6c98fd0e35a94b170a391b8d450049"
+  },
+  {
+    "path": "reports/validation_comparison.csv",
+    "bytes": 699,
+    "sha256": "a0b2ae2f00bdb9bc26d38d40244d75b5b21087e03d983cdf9c2e3c16380a31c9"
+  },
+  {
+    "path": "reports/validation_selection.json",
+    "bytes": 234,
+    "sha256": "a555586c4a8d8051782fdf432fb5d3e72ddcdec4c3e539c15a5dfac769a725d2"
+  }
+]

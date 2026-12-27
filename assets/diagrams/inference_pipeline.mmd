@@ -1,0 +1,4 @@
+flowchart LR
+  A[Transaction Table / CSV] --> B[LogAmount + Cyclical Time + RobustScaler]
+  B --> C[ONNX Runtime CPU: fraud_pattern_sandbox.onnx]
+  C --> D[Anomaly/Fraud Score + Review Queue Priority + Human Triage]

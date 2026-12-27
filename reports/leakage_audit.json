@@ -1,0 +1,15 @@
+{
+  "split_strategy": "Full feature deduplication + strict chronological 70/15/15 split by Time",
+  "raw_total": 284807,
+  "clean_unique_counts": {
+    "train": 198608,
+    "val": 42558,
+    "test": 42560
+  },
+  "duplicates_removed": 1081,
+  "cross_split_md5_overlap": 0,
+  "train_max_time": 132906.0,
+  "val_min_time": 132906.0,
+  "test_min_time": 151320.0,
+  "verified_disjoint": true
+}

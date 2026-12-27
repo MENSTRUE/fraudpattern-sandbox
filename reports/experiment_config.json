@@ -1,0 +1,17 @@
+{
+  "project": "Day 75 - FraudPattern Sandbox",
+  "task": "credit_card_fraud_anomaly_scoring",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-75-dataset/day75_fraudpattern_sandbox",
+  "upstream_sources": {
+    "ulb_creditcard_fraud": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+    "openml_german_credit_risk_31": "https://www.openml.org/d/31"
+  },
+  "mlp_epochs": 16,
+  "mlp_batch_size": 512,
+  "mlp_lr": 0.0015
+}

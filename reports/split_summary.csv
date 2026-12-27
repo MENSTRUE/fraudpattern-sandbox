@@ -1,0 +1,4 @@
+split,n_rows,fraud_count,fraud_rate_pct
+train,198608,366,0.1843
+val,42558,55,0.1292
+test,42560,52,0.1222

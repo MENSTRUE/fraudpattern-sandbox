@@ -1,0 +1,74 @@
+{
+  "champion_model": "rf_classifier",
+  "n_test_transactions": 42560,
+  "optimal_threshold": 0.375,
+  "test_metrics": {
+    "pr_auc": 0.7689236542776439,
+    "roc_auc": 0.9745679093890018,
+    "f1": 0.7878787878787878,
+    "precision": 0.8297872340425532,
+    "recall": 0.75,
+    "balanced_acc": 0.8749059000658699,
+    "threshold": 0.375
+  },
+  "pr_auc_ci95": [
+    0.665365,
+    0.877481
+  ],
+  "confusion_matrix": [
+    [
+      42500,
+      8
+    ],
+    [
+      13,
+      39
+    ]
+  ],
+  "classes": [
+    "normal",
+    "fraud_review"
+  ],
+  "top_features": [
+    {
+      "feature": "V14",
+      "importance": 0.161738
+    },
+    {
+      "feature": "V10",
+      "importance": 0.113824
+    },
+    {
+      "feature": "V17",
+      "importance": 0.108516
+    },
+    {
+      "feature": "V12",
+      "importance": 0.107338
+    },
+    {
+      "feature": "V11",
+      "importance": 0.087087
+    },
+    {
+      "feature": "V4",
+      "importance": 0.086556
+    },
+    {
+      "feature": "V3",
+      "importance": 0.040218
+    },
+    {
+      "feature": "V7",
+      "importance": 0.036457
+    },
+    {
+      "feature": "V16",
+      "importance": 0.033193
+    },
+    {
+      "feature": "V2",
+      "importance": 0.026593
+    }
+  ]
+}

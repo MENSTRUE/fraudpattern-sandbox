@@ -1,0 +1,104 @@
+{
+  "project": "Day 75 - FraudPattern Sandbox",
+  "champion_model": "rf_classifier",
+  "classes": [
+    "normal",
+    "fraud_review"
+  ],
+  "optimal_threshold": 0.375,
+  "n_features": 32,
+  "feature_names": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount",
+    "LogAmount",
+    "Time_sin",
+    "Time_cos"
+  ],
+  "onnx_validation": {
+    "onnx_file": "fraud_pattern_sandbox.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "tx_features",
+    "max_abs_diff": 1.862645149230957e-09,
+    "passed": true,
+    "median_ms_cpu": 0.0167
+  },
+  "test_metrics": {
+    "pr_auc": 0.7689236542776439,
+    "roc_auc": 0.9745679093890018,
+    "f1": 0.7878787878787878,
+    "precision": 0.8297872340425532,
+    "recall": 0.75,
+    "balanced_acc": 0.8749059000658699,
+    "threshold": 0.375
+  },
+  "top_features": [
+    {
+      "feature": "V14",
+      "importance": 0.161738
+    },
+    {
+      "feature": "V10",
+      "importance": 0.113824
+    },
+    {
+      "feature": "V17",
+      "importance": 0.108516
+    },
+    {
+      "feature": "V12",
+      "importance": 0.107338
+    },
+    {
+      "feature": "V11",
+      "importance": 0.087087
+    },
+    {
+      "feature": "V4",
+      "importance": 0.086556
+    },
+    {
+      "feature": "V3",
+      "importance": 0.040218
+    },
+    {
+      "feature": "V7",
+      "importance": 0.036457
+    },
+    {
+      "feature": "V16",
+      "importance": 0.033193
+    },
+    {
+      "feature": "V2",
+      "importance": 0.026593
+    }
+  ]
+}
