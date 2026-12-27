@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { AlertTriangle, CheckCircle, Flag, RefreshCw, ShieldCheck, Sliders } from "lucide-react";
 import type { AnalystDisposition, TransactionScore } from "../types/fraud";
 
@@ -36,7 +36,7 @@ export function TransactionInspector({ tx, disposition, threshold, loading, onSe
 
   function runSandboxPerturb() {
     if (!tx) return;
-    const nextFeatures = { ...tx.raw_features, V14: v14, V17: v17, Amount: editAmount };
+    const nextFeatures: Record<string, number> = { ...tx.raw_features, V14: v14, V17: v17, Amount: editAmount };
     delete nextFeatures.LogAmount;
     onPerturb(tx.tx_id, editAmount, nextFeatures, threshold);
   }
